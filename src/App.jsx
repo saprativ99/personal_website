@@ -9,8 +9,13 @@ function Navbar() {
   return (
     <nav className="navbar">
       <a href="#home" className="brand">Saprativ Chakma</a>
-      <button className="hamburger" onClick={() => setOpen((o) => !o)} aria-label="Toggle menu">
-        &#9776;
+      <button
+        className="hamburger"
+        onClick={() => setOpen((o) => !o)}
+        aria-label={open ? "Close menu" : "Open menu"}
+        aria-expanded={open}
+      >
+        {open ? "×" : "≡"}
       </button>
       <div className={`navbar-links${open ? " open" : ""}`} onClick={() => setOpen(false)}>
         <a href="#home">Home</a>

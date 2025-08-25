@@ -67,7 +67,6 @@ const skills = [
 function About() {
   return (
     <section id="about" className="about-section">
-      <h2 className="section-header">About Me</h2>
       <div>
         <h3 className="subsection-header">Bio</h3>
         <p>My name is Saprativ Chakma, and I am a high school student from Bangladesh. I belong to an ethnic minority group called Chakma. I am passionate about artificial intelligence, technology, and using innovation for social good. In my free time, I enjoy watching soccer, listening to music, and exploring new interests. I am always eager to learn, grow, and make a positive impact in my community and beyond.</p>

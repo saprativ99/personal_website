@@ -34,19 +34,24 @@ function Typewriter() {
     return () => clearTimeout(timeout);
   }, [displayed, typing, textIdx]);
 
-  return <h1 className="typewriter">{displayed}<span className="cursor">|</span></h1>;
+  return (
+    <h1 className="typewriter">
+      {displayed}
+      <span className="cursor">|</span>
+    </h1>
+  );
 }
 
 function Home() {
   return (
     <section id="home" className="section home-section">
       <div className="home-flex">
+        <div className="home-image-wrapper">
+          <img src={profileImg} alt="Profile" className="profile-img" />
+        </div>
         <div className="home-content">
           <p className="greeting">Hi There,</p>
           <Typewriter />
-        </div>
-        <div className="home-image-wrapper">
-          <img src={profileImg} alt="Profile" className="profile-img" />
         </div>
       </div>
     </section>
